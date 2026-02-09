@@ -1,6 +1,6 @@
-# Hi 👋, I'm Mr zaki
+# Hi 👋, I'm Ahmad Zaki
 
-### A passionate developer from around the world
+### Full-Stack Developer | UI Animator | Gamer at Heart 🎮 | Learning AI
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=zaki1383&label=Profile views&color=0e75b6&style=flat" alt="zaki1383" /> </p>
 
